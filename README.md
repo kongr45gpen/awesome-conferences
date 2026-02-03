@@ -21,6 +21,7 @@
   - [Video Calling](#video-calling)
 - [Signage](#signage)
 - [Guides](#guides)
+  - [Conduct](#conduct)
 
 ## Event Organisation
 
@@ -186,6 +187,11 @@ Useful pre-built template websites for your event.
 - [Streaming with FFmpeg](https://trac.ffmpeg.org/wiki/StreamingGuide)
 - [The Software Sustainability Institute's Event Organisation Guide (SSI-EOG)](https://event-organisation-guide.readthedocs.io/en/latest/index.html)
 - [The Less Obvious Conference Checklist](https://github.com/mxsasha/lessobviouschecklist)
+
+### Conduct
+
+- [SeaGL Code of Conduct](https://seagl.org/code_of_conduct.html)
+- [Wikimedia: Keeping events safe](https://outreachdashboard.wmflabs.org/training/support-and-safety/keeping-events-safe)
 
 ## Contribute
 
