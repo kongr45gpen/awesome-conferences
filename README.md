@@ -84,6 +84,7 @@ Everyone's favourite software to make slide decks or fancy animations.
 
 - :page_with_curl: [Ontime](https://github.com/cpvalente/ontime)
 - :heavy_dollar_sign: [stagetimer.io](https://stagetimer.io/)
+- :heavy_dollar_sign: [Shotimer](https://shotimer.io)
 
 ## Web Streaming
 
